@@ -1,6 +1,6 @@
 ---
 name: sigmaos-goa-daemon-maintenance
-description: Maintain SigmaOS-goa-daemon (system): SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-goa-daemon (system): SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-goa-daemon Maintenance & Parity Skill
