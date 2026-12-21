@@ -1,40 +1,20 @@
-# SigmaOS-goa-daemon Component Wiki
+# SigmaOS-goa-daemon
+
+SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-goa-daemon provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-goa-daemon Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-goa-daemon Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-goa-daemon Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-goa-daemon APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-goa-daemon extensions**: Use composition patterns for extensions
+`SigmaOS-goa-daemon` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-goa-daemon follows a SigmaOS-goa-daemon pattern:
-- **SigmaOS-goa-daemon Core**: Provides SigmaOS-goa-daemon support, SigmaOS-goa-daemon management, and SigmaOS-goa-daemon tracking
-- **Management**: Supports SigmaOS-goa-daemon management, SigmaOS-goa-daemon configuration, and SigmaOS-goa-daemon lifecycle
-- **Tracking**: Supports SigmaOS-goa-daemon status, SigmaOS-goa-daemon tracking, and SigmaOS-goa-daemon lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-goa-daemon configurations or unsupported SigmaOS-goa-daemon types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-goa-daemon by given configuration
-- Register a SigmaOS-goa-daemon by given name
-- Get SigmaOS-goa-daemon status and SigmaOS-goa-daemon availability
-- Track SigmaOS-goa-daemon management and SigmaOS-goa-daemon tracking
-- Error types for SigmaOS-goa-daemon failure scenarios or unsupported SigmaOS-goa-daemon types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-goa-daemon configuration
-2. **Act**: Execute the code under test (SigmaOS-goa-daemon init, SigmaOS-goa-daemon management)
-3. **Assert**: Verify the expected SigmaOS-goa-daemon results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-goa-daemon initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-goa-daemon failure scenarios
-- Unit tests provided for SigmaOS-goa-daemon management and configuration
-- Integration tests for full SigmaOS-goa-daemon system with actual SigmaOS-goa-daemon integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source
