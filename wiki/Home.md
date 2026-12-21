@@ -4,7 +4,7 @@ SigmaOS integration for GNOME Online Accounts: package management, config deploy
 
 ## Overview
 
-`SigmaOS-goa-daemon` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-goa-daemon` — SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
