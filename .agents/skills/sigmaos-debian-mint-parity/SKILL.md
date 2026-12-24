@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-goa-daemon (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-goa-daemon (system, Shell).
 ---
 
 # SigmaOS-goa-daemon — Debian & Linux Mint Parity Skill
