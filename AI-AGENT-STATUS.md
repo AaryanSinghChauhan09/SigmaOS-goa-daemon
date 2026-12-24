@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-goa-daemon
-- **Description:** SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
+- **Description:** Integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
 - **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

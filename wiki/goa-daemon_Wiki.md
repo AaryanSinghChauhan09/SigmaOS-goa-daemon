@@ -1,6 +1,6 @@
 # SigmaOS-goa-daemon Component Wiki
 
-SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
+Integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
 
 ## Overview
 

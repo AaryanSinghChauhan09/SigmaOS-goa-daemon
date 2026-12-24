@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-goa-daemon` code, tests, manifests, o
 |-------|-------|
 | **Name** | `SigmaOS-goa-daemon` |
 | **Kebab** | `goa-daemon` |
-| **Description** | SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for GNOME Online Accounts: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

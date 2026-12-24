@@ -1,10 +1,10 @@
 # SigmaOS-goa-daemon
 
-SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
+Integration for GNOME Online Accounts: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-goa-daemon` — SigmaOS integration for GNOME Online Accounts: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-goa-daemon` — Integration for GNOME Online Accounts: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
